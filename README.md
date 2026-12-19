@@ -10,7 +10,7 @@
 
 ## The story in one paragraph
 
-I've worked in semiconductor sales and marketing, co-founded a business, taught in classrooms, and now build enterprise software. That path taught me one thing: software only works when it fits the people using it. So I listen first, simplify the process, then build. Today I design full-stack web apps, automation services and data integrations, and I'm growing into AI products. **Rice MEML '27.**
+I've worked in semiconductor sales and marketing, co-founded a business, taught in classrooms, and now build enterprise software. That path taught me one thing: software only works when it fits the people using it. So I listen to the customer with patience, design the process, build the product and deliver it end to end, with an eye for every detail. Today I design full-stack web apps, automation services and data integrations, and I'm growing into AI products. **Rice MEML '27.**
 
 ## By the numbers
 
