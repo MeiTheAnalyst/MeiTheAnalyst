@@ -10,13 +10,13 @@
 
 ## The story in one paragraph
 
-I've run a business, taught in classrooms, and now build enterprise software. That path taught me one thing: software only works when it fits the people using it. So I listen first, simplify the process, then build. Today I design full-stack web apps, automation services and data integrations, and I'm growing into AI products. **Rice MEML '27.**
+I've worked in semiconductor sales and marketing, co-founded a business, taught in classrooms, and now build enterprise software. That path taught me one thing: software only works when it fits the people using it. So I listen first, simplify the process, then build. Today I design full-stack web apps, automation services and data integrations, and I'm growing into AI products. **Rice MEML '27.**
 
 ## By the numbers
 
-| 4.1M | 3 | 3rd | 2027 |
+| 4.1M | 4 | 3rd | 2027 |
 |:---:|:---:|:---:|:---:|
-| Bike-share rides cleaned in SQL and told as a Tableau story | Careers: business owner, educator, engineer | Year building enterprise web apps | Rice Master of Engineering Management & Leadership |
+| Bike-share rides cleaned in SQL and told as a Tableau story | Careers: tech sales & marketing, co-founder, educator, engineer | Year building enterprise web apps | Rice Master of Engineering Management & Leadership |
 
 ## Selected work
 
